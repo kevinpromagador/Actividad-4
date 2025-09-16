@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let monto = parseFloat(prompt("Ingrese el monto total de la compra:"));
+
+if (monto > 450000) {
+    let descuento = monto * 0.10;
+    let total = monto - descuento;
+    alert("Se aplicó un 10% de descuento\nTotal a pagar: " + total.toFixed(2));
+} else {
+    alert("No aplica descuento\nTotal a pagar: " + monto.toFixed(2));
+}
+
+    </script>
+</body>
+</html>
